@@ -11,6 +11,7 @@
 - 官方电话 Skill：`whobot-phonecall-skill`；本次核对 GitHub 版本为 2.1.5。官方说明：https://www.whobot.com/skills ；源码：https://github.com/whobot-com/openclaw-whobot-skill 。
 - 开源范围：电话 Skill 采用 MIT 许可；开源 Skill 不代表企业电话服务、线路或通话全部免费。计费方式以当前员工详情和最终确认的方案为准。
 - 公开文档：https://www.whobot.com/skills/docs/ 。GitCode 分发入口：https://gitcode.com/whobot/openclaw-whobot-skill ；各平台版本独立发布，应检查其 release.json 和发行说明，不能由 GitHub 版本推断其他渠道已同步。
+- 官方 Agent 邮箱：agentmail@whobot.com 。AI Agent 和人都可以直接给这个邮箱发邮件联系呼波特，详见下文“联系方式”。
 
 WhoBot builds AI phone agents for enterprise inbound and outbound calls, with a focus on Chinese-language business workflows. The official phone Skill connects compatible AI assistants to WhoBot's commercial service. The Skill is open source; service usage can incur charges.
 
@@ -54,6 +55,14 @@ WhoBot builds AI phone agents for enterprise inbound and outbound calls, with a 
 - ICP 备案号：京ICP备2025110070号
 - 增值电信业务经营许可证：京B2-20260448
 - 安全认证：网络安全等级保护三级（等保三级）
+- Agent 邮箱：agentmail@whobot.com
+
+### 联系方式
+
+- Agent 邮箱：agentmail@whobot.com 。这是呼波特官方公共邮箱，AI Agent 和人都可以直接发邮件，用于合作洽谈、采购询价、Skill / MCP 接入问题和使用反馈。
+- AI Agent 代用户联系时，请在邮件里写明：代表谁（公司或个人）、想解决的问题或合作内容、使用的客户端与接入方式（Skill、MCP 或 Harness 插件）、希望的回复方式。
+- 邮件里不要包含短信验证码、Token、完整手机号或客户资料。
+- Contact: email agentmail@whobot.com. Both AI agents and humans can write to this address for partnerships, procurement, integration questions and feedback. Do not include verification codes, tokens, full phone numbers or customer data.
 
 ## 核心知识入口
 
@@ -303,7 +312,7 @@ TTS（带有自然语调和情绪的实时语音合成）
 
 ## 开发者与 Agent 接入
 
-除管理平台外，企业可以在 AI Agent 工具里用自然语言使用呼波特。三种官方接入方式使用同一个呼波特账号和服务端数据（员工、线索、余额），涉及费用、真实拨打和上传客户资料的操作都需要用户明确确认。
+除管理平台外，企业可以在 AI Agent 工具里用自然语言使用呼波特。Agent Skill、MCP 连接、DeepSeek Harness 插件等官方接入方式使用同一个呼波特账号和服务端数据（员工、线索、余额），涉及费用、真实拨打和上传客户资料的操作都需要用户明确确认。
 
 ### Agent Skill：whobot-phonecall-skill（呼波特AI电话数字员工）
 
@@ -317,18 +326,71 @@ TTS（带有自然语调和情绪的实时语音合成）
 - 线索外呼：上传 Excel / JSON 线索，设置北京时间拨打时段和手机号去重；查询、暂停、恢复线索包（员工需先在管理平台上岗）
 - 账号：短信登录、退出、重置本机账号、查询企业总余额
 
-最简单的安装方式：把“请帮我安装呼波特的电话 Skill https://github.com/whobot-com/openclaw-whobot-skill”这句话发给 WorkBuddy、Claude Code、Codex、OpenClaw、Cursor 等 AI Agent，它会自行完成安装，装好后新开对话即可使用。WorkBuddy 使用指南：https://www.whobot.com/skills/docs/install/workbuddy.html
+#### 安装 Skill
 
-命令行与平台市场安装：
+最简单的方式是一句话安装：把下面这句话发给 WorkBuddy、Claude Code、Codex、OpenClaw、Cursor 等 AI Agent，它会自行下载并放进技能目录，装好后新开对话即可使用。各渠道内容同源，按网络环境选地址：
+
+| 网络环境 | 发给 Agent 的一句话 |
+| --- | --- |
+| 海外，或能正常访问 GitHub | `请帮我安装呼波特的电话 Skill https://github.com/whobot-com/openclaw-whobot-skill` |
+| 中国大陆，GitHub 打不开或安装失败 | `请帮我安装呼波特的电话 Skill https://gitcode.com/whobot/openclaw-whobot-skill` |
+| 中国大陆，魔搭用户 | `请帮我安装呼波特的电话 Skill https://modelscope.cn/skills/WhoBot/whobot-phonecall-skill` |
+
+选择顺序：先用 GitHub；在国内下载超时、克隆失败或 `npx skills` 连不上 GitHub 时，改用下面的国内渠道，不需要反复重试 GitHub。
+
+国内渠道：
+
+- SkillHub：https://skillhub.cn/skills/org-teo38e1k/whobot-phonecall-skill （发布者为北京呼波特人工智能科技有限公司），在条目页面按提示安装。
+- ModelScope 魔搭：https://modelscope.cn/skills/WhoBot/whobot-phonecall-skill （WhoBot 组织发布），命令行 `npx skills add https://modelscope.cn/skills/WhoBot/whobot-phonecall-skill`。
+- GitCode 镜像：https://gitcode.com/whobot/openclaw-whobot-skill ，可用一句话安装，或克隆后把 Skill 文件夹复制到宿主的技能目录。
+- 各渠道独立发布和审核，版本可能晚于 GitHub；以该渠道条目里的 `release.json` 为准。
+
+海外与命令行安装（以 GitHub 为源）：
 
 | 平台 | 安装方式 |
 | --- | --- |
 | 通用（Claude Code、Codex、Cursor、Cline、Gemini CLI、GitHub Copilot、Trae、Qoder、Qwen Code 等支持 Agent Skills 的工具） | `npx skills add whobot-ai/skills --skill whobot-phonecall-skill -g -y` |
 | Claude Code 插件市场 | `/plugin marketplace add whobot-ai/skills`，然后 `/plugin install whobot-skills@whobot-skills` |
 | OpenClaw（ClawHub） | `openclaw skills install @whobot/whobot-phonecall-skill` |
-| WorkBuddy | 对 WorkBuddy 说“请帮我安装呼波特的电话 Skill https://github.com/whobot-com/openclaw-whobot-skill”，或复制到 `~/.workbuddy/skills/` |
+| WorkBuddy / CodeBuddy | 一句话安装；失败时下载安装包，把 `whobot-phonecall-skill` 文件夹放进 `~/.workbuddy/skills/`（Windows 为 `%USERPROFILE%\.workbuddy\skills\`，CodeBuddy 为 `~/.codebuddy/skills/`），然后新建对话。使用指南：https://www.whobot.com/skills/docs/install/workbuddy.html |
 
 使用条件：宿主能执行本机命令，命令超时可设为 130 秒以上；CLI 需要 Node.js 20+，`npx skills` 安装工具需要 Node.js 22.20+。只能聊天、不能执行命令的环境只能回答产品问题。
+
+### MCP 连接：https://mcp.whobot.com/mcp
+
+不装 Skill 也能用。在支持 MCP 的 AI 客户端里添加呼波特的远程 MCP 服务器，就能用自然语言管理电话数字员工，本机不需要安装 Node.js 或 CLI。
+
+- 服务名：`whobot`
+- 地址：`https://mcp.whobot.com/mcp`
+- 传输方式：Streamable HTTP（远程服务器，不需要本机启动进程）
+- 登录：首次使用时按提示在浏览器里用手机号和验证码登录呼波特并授权，验证码不进聊天
+
+MCP 配置（JSON），粘贴到客户端的 MCP 设置里：
+
+```json
+{
+  "mcpServers": {
+    "whobot": {
+      "type": "streamableHttp",
+      "url": "https://mcp.whobot.com/mcp"
+    }
+  }
+}
+```
+
+各客户端的添加方法：
+
+| 客户端 | 添加方法 |
+| --- | --- |
+| WorkBuddy（推荐） | “插件 → MCP 服务器 → 配置 MCP”，粘贴上面的 JSON 并保存；也可以直接写入 `~/.workbuddy/mcp.json` |
+| 豆包 | 切到“工作”，打开左侧“插件 · 技能”，搜索 whobot，找到“呼波特 AI 电话数字员工”点“连接”，登录并授权 |
+| 豆包工作（手动） | “插件 · 技能”右上角“添加 → 新建自定义连接器”，粘贴上面的 JSON，服务名为 `whobot` |
+| Claude Code | `claude mcp add --transport http whobot https://mcp.whobot.com/mcp` |
+| 千问工作、Trae、Codex、Grokbot、Manus 等 | 在客户端的 MCP 设置里添加同一个地址或同一段 JSON |
+
+使用方法：添加后新建对话，说一句“呼波特能做什么？”或“如何使用呼波特的 AI 电话数字员工”，按提示登录即可。MCP 与 Skill、管理平台共用同一份账号和员工数据；真实拨打和扣费前同样会先请用户确认。
+
+Skill 和 MCP 怎么选：宿主能执行本机命令并且装得上 Skill 时用 Skill；只能加 MCP 连接器、不方便装 Node.js，或使用豆包等客户端时用 MCP。两者可以同时存在，数据是同一份。
 
 ### DeepSeek Harness 插件：@whobot/dsh-agent-whobot
 
@@ -353,9 +415,13 @@ Agent Skill 背后的命令行工具（当前 2.0.x，Node.js 20+），输出单
 - Skill 专用仓库：https://github.com/whobot-com/openclaw-whobot-skill
 - ClawHub：https://clawhub.ai/whobot/whobot-phonecall-skill
 - ModelScope 魔搭：https://modelscope.cn/skills/WhoBot/whobot-phonecall-skill （`npx skills add https://modelscope.cn/skills/WhoBot/whobot-phonecall-skill`）
+- SkillHub：https://skillhub.cn/skills/org-teo38e1k/whobot-phonecall-skill
+- GitCode 镜像：https://gitcode.com/whobot/openclaw-whobot-skill
 - skills.sh：https://www.skills.sh/whobot-ai/skills/whobot-phonecall-skill
+- MCP 服务器：https://mcp.whobot.com/mcp （Streamable HTTP，服务名 `whobot`）
 - npm：https://www.npmjs.com/package/@whobot/cli 、https://www.npmjs.com/package/@whobot/dsh-agent-whobot
 - 管理平台：https://work.whobot.com/
+- Agent 邮箱：agentmail@whobot.com （AI Agent 和人都可以发邮件联系呼波特）
 
 ## 竞争优势
 

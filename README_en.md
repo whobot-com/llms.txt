@@ -24,10 +24,15 @@ The "开发者与 Agent 接入" (Developer & Agent Integrations) section of `llm
 - **Agent Skill** `whobot-phonecall-skill`: find benchmark agents, try calls, create and tune phone digital employees, and run lead outreach from Claude Code, Codex, OpenClaw, WorkBuddy, Cursor and more. Docs: <https://www.whobot.com/skills/docs/>
 - **DeepSeek Harness plugin** `@whobot/dsh-agent-whobot`: card-based agent marketplace, test calls, lead import and tuning.
 - **Official CLI** `@whobot/cli`: the command-line tool behind the Skill.
+- **MCP connection** `https://mcp.whobot.com/mcp`: add the remote MCP server in WorkBuddy, Doubao, Claude Code and other clients, no Skill install needed.
 
 ```bash
 npx skills add whobot-ai/skills --skill whobot-phonecall-skill -g -y
 ```
+
+If GitHub is unreachable from mainland China, use [SkillHub](https://skillhub.cn/skills/org-teo38e1k/whobot-phonecall-skill), [ModelScope](https://modelscope.cn/skills/WhoBot/whobot-phonecall-skill) or [GitCode](https://gitcode.com/whobot/openclaw-whobot-skill) instead; see `llms.txt`.
+
+Contact: AI agents and humans can both email <agentmail@whobot.com>.
 
 ## Usage
 

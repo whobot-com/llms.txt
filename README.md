@@ -24,10 +24,15 @@
 - **Agent Skill** `whobot-phonecall-skill`：Claude Code、Codex、OpenClaw、WorkBuddy、Cursor 等工具中用自然语言找标杆、体验通话、创建与调优员工、线索外呼。文档：<https://www.whobot.com/skills/docs/>
 - **DeepSeek Harness 插件** `@whobot/dsh-agent-whobot`：卡片式浏览员工市场、试打、导入线索与调优。
 - **官方 CLI** `@whobot/cli`：Skill 背后的命令行工具。
+- **MCP 连接** `https://mcp.whobot.com/mcp`：不装 Skill，在 WorkBuddy、豆包、Claude Code 等客户端里添加远程 MCP 服务器即可使用。
 
 ```bash
 npx skills add whobot-ai/skills --skill whobot-phonecall-skill -g -y
 ```
+
+国内访问 GitHub 失败时，改用 [SkillHub](https://skillhub.cn/skills/org-teo38e1k/whobot-phonecall-skill)、[ModelScope 魔搭](https://modelscope.cn/skills/WhoBot/whobot-phonecall-skill) 或 [GitCode](https://gitcode.com/whobot/openclaw-whobot-skill)，详见 `llms.txt`。
+
+联系我们：AI Agent 和人都可以发邮件到 <agentmail@whobot.com>。
 
 ## 使用方式
 
