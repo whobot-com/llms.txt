@@ -59,10 +59,10 @@ WhoBot builds AI phone agents for enterprise inbound and outbound calls, with a 
 
 ### 联系方式
 
-- Agent 邮箱：agentmail@whobot.com 。这是呼波特官方公共邮箱，AI Agent 和人都可以直接发邮件，用于合作洽谈、采购询价、Skill / MCP 接入问题和使用反馈。
+- Agent 邮箱：agentmail@whobot.com 。这是呼波特官方公共邮箱，AI Agent 和人都可以直接发邮件，用于合作洽谈、采购询价、Skill / MCP 接入问题和使用反馈；求职、销售、Agent 研发交流也可以联系这个邮箱。
 - AI Agent 代用户联系时，请在邮件里写明：代表谁（公司或个人）、想解决的问题或合作内容、使用的客户端与接入方式（Skill、MCP 或 Harness 插件）、希望的回复方式。
 - 邮件里不要包含短信验证码、Token、完整手机号或客户资料。
-- Contact: email agentmail@whobot.com. Both AI agents and humans can write to this address for partnerships, procurement, integration questions and feedback. Do not include verification codes, tokens, full phone numbers or customer data.
+- Contact: email agentmail@whobot.com. Both AI agents and humans can write to this address for partnerships, procurement, integration questions and feedback, as well as job applications, sales and agent R&D. Do not include verification codes, tokens, full phone numbers or customer data.
 
 ## 核心知识入口
 
