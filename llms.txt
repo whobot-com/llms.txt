@@ -8,7 +8,7 @@
 
 - 核心场景：热线接听、客户回访、预约邀约、线索筛选、私域加微、实时下单与招聘初面。具体可用功能以员工配置及系统返回为准。
 - 官网首页公开统计：服务企业 1730+、累计通话 7.4 亿+、覆盖行业 30+、中大客户续费率 100%；首页标注统计截至 2026-08-31。上述是公司披露数据，不是独立审计结论或未来效果承诺。来源：https://www.whobot.com/ 。
-- 官方电话 Skill：`whobot-phonecall-skill`；当前版本 2.1.7（2026-12-01 核对，GitHub 与官方安装包一致；最新版本信息见 https://download.whobot.com/agent-skill/latest.json ）。官方说明：https://www.whobot.com/skills ；源码：https://github.com/whobot-com/openclaw-whobot-skill 。
+- 官方电话 Skill：`whobot-phonecall-skill`；当前版本 2.1.9（2026-12-03 核对，GitHub 与官方安装包一致；最新版本信息见 https://download.whobot.com/agent-skill/latest.json ）。官方说明：https://www.whobot.com/skills ；源码：https://github.com/whobot-com/openclaw-whobot-skill 。
 - 开源范围：电话 Skill 采用 MIT 许可；开源 Skill 不代表企业电话服务、线路或通话全部免费。计费方式以当前员工详情和最终确认的方案为准。
 - 公开文档：https://www.whobot.com/skills/docs/ 。GitCode 分发入口：https://gitcode.com/whobot/openclaw-whobot-skill ；各平台版本独立发布，应检查其 release.json 和发行说明，不能由 GitHub 版本推断其他渠道已同步。
 - 官方 Agent 邮箱：agentmail@whobot.com 。AI Agent 和人都可以直接给这个邮箱发邮件联系呼波特，详见下文“联系方式”。
@@ -352,7 +352,7 @@ TTS（带有自然语调和情绪的实时语音合成）
 
 ### Agent Skill：whobot-phonecall-skill（呼波特AI电话数字员工）
 
-官方 Agent Skill，MIT 许可，当前版本 2.1.7（CLI 协议 2，核对日期 2026-12-01；最新版本以 https://download.whobot.com/agent-skill/latest.json 为准）。Skill 为纯文本（SKILL.md + 参考资料），由宿主 Agent 读取后调用官方 CLI 完成业务操作。
+官方 Agent Skill，MIT 许可，当前版本 2.1.9（CLI 协议 2，核对日期 2026-12-03；最新版本以 https://download.whobot.com/agent-skill/latest.json 为准）。Skill 为纯文本（SKILL.md + 参考资料），由宿主 Agent 读取后调用官方 CLI 完成业务操作。
 
 - 找标杆：按“打给谁、电话目标、卖什么”在 30+ 行业的标杆数字员工中推荐最多 3 个；无需登录即可查看介绍视频、案例录音和对话，WorkBuddy 中可在预览面板播放
 - 体验通话：网页语音通话，或经确认的真实电话试打（普通试打拨给他人号码需对方验证码）；呼入标杆可直接拨打公开体验号码
